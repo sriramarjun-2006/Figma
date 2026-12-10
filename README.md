@@ -33,9 +33,91 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+~~~
+Page 1:
+ <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="styleguide.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="frame" ><img class="image" src="img/image-1.png" />
+<div class="text-wrapper" >SEC COMPETITON</div>
+<button class="button-liquid-glass" ><div class="BG" ><div class="white-backing" ></div>
+<div class="tint" ></div>
+<div class="glass-effect" ></div></div>
+<div class="text" ><div class="symbol" >Login</div></div></button>
+<button class="div" ><div class="BG" ><div class="white-backing-2" ></div>
+<div class="tint-2" ></div>
+<div class="glass-effect" ></div></div>
+<div class="symbol-wrapper" ><div class="symbol-2" >Register</div></div></button></div>
+</body>
+</html>
 
+Page 2:
+   <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="frame" ><img class="image" src="img/image-2.png" />
+<div class="text-wrapper" >sports day events</div>
+<div class="div" >*Athletics</div>
+<div class="text-wrapper-2" >*Volleyball</div>
+<div class="text-wrapper-3" >*Football</div>
+<div class="text-wrapper-4" >*Hockey</div>
+<div class="text-wrapper-5" >*Handball</div></div>
+</body>
+</html>
+
+Page 3:
+
+  <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="styleguide.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="frame" ><img class="image" src="img/image-3.png" />
+<div class="text-wrapper" >Name:</div>
+<div class="div" >Gender:</div>
+<div class="text-wrapper-2" >Department:</div>
+<div class="text-wrapper-3" >Register no:</div>
+<div class="text-wrapper-4" >Event to Register:</div>
+<div class="text-wrapper-5" >Mobile no:</div>
+<button class="button" ><div class="button-2" >Register</div></button></div>
+</body>
+</html>
+
+Page 4:
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="label" ><div class="text-wrapper" >Thank you!!</div></div>
+</body>
+</html>
+~~~
 
 ## OUTPUT:
+<img width="1107" height="353" alt="WhatsApp Image 2026-12-10 at 7 04 45 PM" src="https://github.com/user-attachments/assets/85c6bc98-2321-4e1a-a596-a6aa88cf3209" />
 
 
 ## RESULT:
